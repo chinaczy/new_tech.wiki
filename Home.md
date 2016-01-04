@@ -9,8 +9,6 @@ Realm是一个可以替代SQLite以及ORMlibraries的轻量级数据库。
 
 **Android 高清加载巨图方案 拒绝压缩图片**
 
-
 http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/1021/3607.html
-
 
 使用BitmapRegionDecoder来获取局部bitmap对象。
